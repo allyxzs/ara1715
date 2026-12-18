@@ -1,0 +1,7 @@
+{
+  "stations": 8,
+  "work_sec": 40,
+  "rest_sec": 20,
+  "rounds": 3,
+  "level": 2
+}
