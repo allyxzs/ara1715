@@ -1,0 +1,18 @@
+[package]
+name = "ara1715"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1715 Cross Training Circuit Builder - local balanced conditioning circuits with timers, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara1715"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara1715"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
